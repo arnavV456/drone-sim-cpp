@@ -1,6 +1,6 @@
 # A drone simulator from scratch, in about 100 lines of C++
 
-The code from my two-part video "Simulating a Drone From Scratch in C++". raylib only opens the window and draws; all the physics and the PID controller are in `drone.cpp`.
+The code from my videos "Simulating a Drone From Scratch in C++", parts 1 and 2. In part 3 the drone gets real sensors and a Kalman filter, that code is in [`part3/`](part3). raylib only opens the window and draws; all the physics and the PID controller are in `drone.cpp`.
 
 ## Run it (Ubuntu)
 
